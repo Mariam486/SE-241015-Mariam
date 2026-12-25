@@ -1,0 +1,23 @@
+﻿name: My First CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Welcome Message
+        run: echo "Pipeline started successfully!"
+
+      - name: Check Repository
+        run: echo "Code pushed successfully!"
+
+      - name: Pipeline Completed
+        run: echo "All steps completed successfully!"
