@@ -1,4 +1,5 @@
 ﻿print("Hello! My name is Mariam Fatima.")
 print("Roll Number: SE241015")
 print("Software Engineering - CI Pipeline Project")
-print("My GitHub Actions pipeline is working!")
+print("This is my second automatic GitHub Actions run!")
+print("My pipeline starts automatically when I push to main.")
